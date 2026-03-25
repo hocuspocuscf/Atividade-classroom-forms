@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+</head>
+
+<style>
+
+  h1{
+
+    text-align: center;
+  }
+
+  .form{
+    
+  }
+
+  #idade{
+    width: 5%;
+  }
+
+  .cxObs{
+    display: flex;
+  }
+
+  #cadastrar{
+    background-color: rgb(29, 29, 228);
+    color: aliceblue;
+  }
+
+</style>
+
+<body>
+
+    <h1> Formulário de cadastro </h1>
+   
+    <hr>
+
+    <form action="">    
+
+        <div class="form">
+
+            <label for="nome"> Nome:</label>
+            <input type="text" name="nome" id="nome">
+
+            <br>
+            <hr>
+
+            <label for="email"> Email:</label>
+            <input type="email" name="email" id="email">
+
+            <br>
+            <hr>
+
+            <label for=""> Senha:</label>
+            <input type="password" name="senha" id="senha">
+
+            <br>
+            <hr>
+
+            <label for="idade"> Idade:</label>
+            <input type="number" name="idade" id="idade" min="0" max="150"> 
+
+            <br>
+            <hr>
+
+            <label for="tel"> Telefone:</label>
+            <input type="tel" name="tel" id="tel">
+
+            <br>
+            <hr>
+
+            <label for="url"> Site:</label>
+            <input type="url" name="url" id="url">
+
+            <br>
+            <hr>
+
+            <label for="dtNasc"> Data de nascimento:</label>    
+            <input type="date" name="dtNasc" id="dtNasc">
+
+            <br>
+            <hr>
+
+            <label for="hr"> Hora preferida:</label>
+            <input type="time">
+
+            <br>
+            <hr>
+
+            <label for="corFav"> Cor favorita:</label>
+            <input type="color">
+
+            <br>
+            <hr>
+
+            <label for="nivSat"> Nível satisfação:</label>
+            <input type="range" min="0" max="100">
+
+            <br>
+            <hr>
+
+            <label for="interesses"> Interesses:</label>
+
+            <input type="checkbox" name="cx1">
+            <label for="futebol">Futebol</label>
+
+            <input type="checkbox" name="cx2">
+            <label for="futebol"> Programação</label>
+
+            <input type="checkbox" name="cx3">
+            <label for="futebol"> Games</label>
+
+            <br>
+            <hr>
+
+            <label for="sexo"> Sexo:</label>
+            <select name="sexo" id="sexo">
+                <option value="Masculino"> Masculino </option>
+                <option value="Feminino"> Feminino </option>
+            </select>
+
+            <br>
+            <hr>
+
+            <div class="cxObs">
+                <label for="obs"> Observações:</label>
+                <textarea name="obs" id=""></textarea>
+            </div>
+            
+            <br>
+            <hr>
+
+            <label for="file"> Foto de perfil:</label>
+            <input type="file" name="file" id="file"> 
+            
+            <br>
+            <hr>
+
+            <input type="submit" name="cadastrar" id="cadastrar" value="Cadastrar">
+            <input type="reset" value="Limpar" name="limpar" id="limpar">
+        </div>
+
+    </form>
+</body>
+</html> 
